@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "name": "wme-sdk-typings-constants-issue",
+  "description": "Démonstration du problème avec les constantes de wme-sdk-typings en TypeScript",
+  "devDependencies": {
+    "@rollup/plugin-typescript": "^12.1.0",
+    "rollup": "^4.45.1",
+    "tslib": "^2.7.0",
+    "typescript": "^5.6.3",
+    "wme-sdk-typings": "https://web-assets.waze.com/wme_sdk_docs/production/latest/wme-sdk-typings.tgz"
+  },
+  "scripts": {
+    "build": "rollup -c",
+    "type-check": "tsc --noEmit",
+    "watch": "rollup -c --watch"
+  }
+}
